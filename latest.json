@@ -1,6 +1,6 @@
 {
-  "version": "1.2.2",
-  "setup": "FabLNX-Drafter-Setup-1.2.2.exe",
-  "sha256": "a655818e5567e82ef587cc6c8826beb254322c2cf17edd31f5ac8f4cc2c1c47d",
-  "notes": "Version 1.2.2\r\n\r\n- The console\u0027s help now lists --anchor-rod-plan and --level-plans (they already worked; the window\u0027s boxes are unchanged).\r\n- This is the first version sent out through the download page: a PC with 1.2.1 fetches it by itself and installs it the next time FabLNX Drafter starts."
+  "version": "1.3.0",
+  "setup": "FabLNX-Drafter-Setup-1.3.0.exe",
+  "sha256": "2ce1b37c7bf6a5357997091ae1169634b543cb455449412770666aac06899c51",
+  "notes": "Version 1.3.0\r\n\r\n- Weld symbols: the arrow lands on the steel of the joint, for every welded component (rule R73).\r\n- Hole notes: the leader points from the topmost hole of its group (rule R74).\r\n- Bracing: brace sheets with the working line, work points, bevel triangle and their eight checks; new marks GP (loose gusset plate) and GR (grating); horizontal bracing on the plan of its level (rules R37 to R72, first part).\r\n- These drawing rules pass their tests, but none of them has drawn a sheet in Tekla yet. Try a few sheets before a full run."
 }
